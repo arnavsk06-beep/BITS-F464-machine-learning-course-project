@@ -1,0 +1,21 @@
+,PJME,PJMW
+source,./pjm_data/PJME_hourly.csv,./pjm_data/PJMW_hourly.csv
+load_column,PJME_MW,PJMW_MW
+rows_raw,145366,143206
+unparseable_timestamps,0,0
+null_load_values,0,0
+file_was_sorted,False,False
+duplicate_timestamps,4,4
+first_timestamp,2002-01-01 01:00:00,2002-04-01 01:00:00
+last_timestamp,2018-08-03 00:00:00,2018-08-03 00:00:00
+non_hourly_steps,30,30
+missing_hours,30,30
+longest_gap_h,1,1
+hours_interpolated,30,30
+hours_left_missing,0,0
+nonpositive_values,0,0
+robust_z_gt_6 (kept),0,0
+min_MW,14544.0,487.0
+mean_MW,32078.927654203806,5602.2143934316355
+max_MW,62009.0,9594.0
+hourly_rows_final,145392,143232

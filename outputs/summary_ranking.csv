@@ -1,0 +1,9 @@
+,MAE,MAE,rank,rank
+,PJME,PJMW,PJME,PJMW
+model,,,,
+seasonal_naive,3661.6,609.5,6,6
+linear_regression,1986.6,318.9,5,5
+lightgbm,1909.5,310.0,3,3
+xgboost,1901.4,309.9,2,2
+lstm,1879.4,311.2,1,4
+gru,1930.1,306.4,4,1

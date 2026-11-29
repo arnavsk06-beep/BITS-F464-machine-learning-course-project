@@ -1,0 +1,9 @@
+spec,n_one_hot_cols,one_hot_on,n_numeric,numeric_vars,note
+onehot_full,3,"hour, dow, month",16,"lag_0, lag_1, lag_2, lag_3, lag_6, lag_12, lag_24, lag_48, lag_168, lag_wk_tgt, rmean_24, rstd_24, rmean_168, rstd_168, is_weekend, is_holiday",THE BASELINE: one-hot hour/dow/month + lags + rolling stats + weekend/holiday flags
+onehot_no_rolling,3,"hour, dow, month",12,"lag_0, lag_1, lag_2, lag_3, lag_6, lag_12, lag_24, lag_48, lag_168, lag_wk_tgt, is_weekend, is_holiday",one-hot calendar + lags + flags (no rolling mean/std)
+onehot_no_lags,3,"hour, dow, month",6,"rmean_24, rstd_24, rmean_168, rstd_168, is_weekend, is_holiday",one-hot calendar + rolling stats + flags (no lags)
+onehot_calendar_only,3,"hour, dow, month",2,"is_weekend, is_holiday",one-hot hour/dow/month + flags only (no load history)
+lags_only,0,,10,"lag_0, lag_1, lag_2, lag_3, lag_6, lag_12, lag_24, lag_48, lag_168, lag_wk_tgt",lag features only (no calendar)
+onehot_hour_x_weekend,4,"hour, dow, month, hour_x_weekend",16,"lag_0, lag_1, lag_2, lag_3, lag_6, lag_12, lag_24, lag_48, lag_168, lag_wk_tgt, rmean_24, rstd_24, rmean_168, rstd_168, is_weekend, is_holiday",baseline + hour x weekend interaction dummies
+onehot_hour_x_dow,4,"hour, dow, month, hour_x_dow",16,"lag_0, lag_1, lag_2, lag_3, lag_6, lag_12, lag_24, lag_48, lag_168, lag_wk_tgt, rmean_24, rstd_24, rmean_168, rstd_168, is_weekend, is_holiday",baseline + hour x day-of-week interaction dummies (168 extra columns)
+raw_26_features,0,,26,"lag_0, lag_1, lag_2, lag_3, lag_6, lag_12, lag_24, lag_48, lag_168, lag_wk_tgt, rmean_24, rstd_24, rmean_168, rstd_168, hour, dow, month, doy, is_weekend, is_holiday, hour_sin, hour_cos, dow_sin, dow_cos, doy_sin, doy_cos","all 26 raw columns (integers + sin/cos), standardised; no one-hot"
